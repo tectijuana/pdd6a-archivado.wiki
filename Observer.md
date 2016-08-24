@@ -14,7 +14,7 @@ Es usado en programación para monitorear el estado de un objeto en un programa.
 
 ## **Diagrama UML**
 
-<a href="http://es.tinypic.com?ref=sos6ds" target="_blank"><img src="http://i63.tinypic.com/sos6ds.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+![](https://lh5.googleusercontent.com/rhCz8rvvliohkvWEs75W0JYz6PHhucjaAxrF8bHLhX4G9dx96zSDh9SSuzEU-t2EEWst-qoL_INklDR6raOk9YbpkhPdfXktlyYI1Rj79-E48s7YyA)
 
 
 
@@ -25,3 +25,8 @@ Es usado en programación para monitorear el estado de un objeto en un programa.
 **SubjectConcreto:** almacena el estado que es objeto de interés de los observadores y envía un mensaje a sus observadores cuando su estado cambia.
 
 **ObserverConcreto:** mantiene una referencia a un SubjectConcreto. Almacena el estado del Subject que le resulta de interés. Implementa la interfaz de actualización de Observer para mantener la consistencia entre los dos estados.
+
+
+
+
+Cibergrafia: http://migranitodejava.blogspot.mx/2011/06/observer.html
